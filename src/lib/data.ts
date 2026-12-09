@@ -7,7 +7,7 @@ export const COMPANY = {
   shortName: "RaveSoft",
   tagline: "Software Solutions Built to Power Modern African Businesses",
   description:
-    "RaveSoft Digital Solutions Ltd builds custom software, SaaS platforms, POS & ERP systems, mobile apps, AI automation, and premium websites for businesses across Ghana, Nigeria, Kenya, South Africa, Ivory Coast, Senegal, Tanzania, Uganda, Ethiopia, Rwanda, Cameroon, and all 54 African countries.",
+    "RaveSoft Digital Solutions Ltd is a Ghana-based software company building custom software, SaaS platforms, POS and ERP systems, mobile apps, AI automation, and business websites. We work remotely with businesses across African markets, with project scope and country-specific requirements confirmed during discovery.",
   email: "info@ravesoftsolutions.com",
   phone: "0531561484",
   phoneGhana: "0531561484",
@@ -725,11 +725,10 @@ export const WHY_RAVESOFT = [
 ];
 
 export const PROOF_ITEMS = [
-  { value: "500+", label: "Businesses running on systems we built" },
-  { value: "20+", label: "Industries served across Africa" },
-  { value: "40+", label: "African countries we actively serve" },
-  { value: "5+", label: "Ready-to-deploy software products" },
+  { value: "Business-first", label: "Solutions designed around your workflows" },
+  { value: "Industry-focused", label: "Software for real operational needs" },
   { value: "End-to-end", label: "Strategy, design, build, and support" },
+  { value: "Africa-focused", label: "Remote delivery across African markets" },
 ];
 
 export const BLOG_POSTS = [
@@ -908,81 +907,6 @@ export const BUDGET_RANGES = [
   "$25,000+",
 ];
 
-export const TESTIMONIALS = [
-  {
-    id: 1,
-    name: "Kwame Asante",
-    role: "Owner",
-    company: "Asante Retail Group",
-    location: "Kumasi, Ghana",
-    avatar: "KA",
-    avatarColor: "#3b82f6",
-    rating: 5,
-    text: "CliqPOS transformed how we run our 3 retail branches. Sales reports that used to take hours now happen instantly. We caught a stock discrepancy in week one that saved us over GH₵12,000.",
-    product: "CliqPOS",
-  },
-  {
-    id: 2,
-    name: "Dr. Amina Bello",
-    role: "Medical Director",
-    company: "Bello Medical Centre",
-    location: "Abuja, Nigeria",
-    avatar: "AB",
-    avatarColor: "#ef4444",
-    rating: 5,
-    text: "Our Hospital Management System handles patient records, billing, lab, and pharmacy in one place. We've eliminated paper files entirely. RaveSoft's support team is always available when we need them.",
-    product: "Hospital System",
-  },
-  {
-    id: 3,
-    name: "James Kariuki",
-    role: "Director",
-    company: "Kariuki Academy Group",
-    location: "Nairobi, Kenya",
-    avatar: "JK",
-    avatarColor: "#10b981",
-    rating: 5,
-    text: "The school management system handles our 4 campuses seamlessly — admissions, fees, results, and parent communication all automated. Parents love the updates on their phones. Worth every cent.",
-    product: "School System",
-  },
-  {
-    id: 4,
-    name: "Fatima Mensah",
-    role: "General Manager",
-    company: "Palm View Hotel",
-    location: "Accra, Ghana",
-    avatar: "FM",
-    avatarColor: "#8b5cf6",
-    rating: 5,
-    text: "Bookings, housekeeping, billing, and guest management — all in one dashboard. Overbookings dropped to zero after we switched. RaveSoft actually listened to how hotels work before building anything.",
-    product: "Hotel System",
-  },
-  {
-    id: 5,
-    name: "Emmanuel Osei",
-    role: "CEO",
-    company: "Osei Manufacturing Ltd",
-    location: "Tema, Ghana",
-    avatar: "EO",
-    avatarColor: "#f97316",
-    rating: 5,
-    text: "We replaced 5 separate spreadsheets with RaveSoft's ERP. Procurement, inventory, sales, and HR are now connected. Our team spends less time on admin and more time on what actually matters.",
-    product: "ERP System",
-  },
-  {
-    id: 6,
-    name: "Sandra Acheampong",
-    role: "HR Manager",
-    company: "BuildRight Construction",
-    location: "Accra, Ghana",
-    avatar: "SA",
-    avatarColor: "#f59e0b",
-    rating: 5,
-    text: "Payroll used to take 3 days every month. Now it takes 30 minutes. Staff attendance, leave tracking, payslips — all automated. No more payroll errors, no more complaints from staff.",
-    product: "HR & Payroll",
-  },
-];
-
 export const FAQ_ITEMS = [
   {
     question: "How much does a project cost?",
@@ -1007,7 +931,7 @@ export const FAQ_ITEMS = [
   {
     question: "Do you work with businesses outside Ghana?",
     answer:
-      "Yes — we serve businesses across all 54 African countries and internationally. We have clients in Nigeria, Kenya, South Africa, Ivory Coast, the UK, and the US. All project communication, meetings, and support happen remotely with no issues.",
+      "Yes. RaveSoft is based in Ghana and can work remotely with businesses in other African markets. During discovery, we confirm project fit, delivery arrangements, payment options, integrations, and any country-specific requirements before proposing a solution.",
   },
   {
     question: "Who owns the code and software after delivery?",
