@@ -8,7 +8,7 @@ import CTASection from "@/components/ui/CTASection";
 export const metadata: Metadata = {
   title: "About RaveSoft | Software Company in Ghana Serving All of Africa",
   description:
-    "RaveSoft Digital Solutions is Ghana's leading software company. Based in Accra, we've built custom software, POS systems, ERP, and web solutions for 100+ businesses across 54 African countries.",
+    "RaveSoft Digital Solutions Ltd is a Ghana-based software development company in Accra. We build custom software, POS and ERP systems, SaaS platforms, websites, mobile apps and AI automation for businesses, with remote project delivery considered across African markets.",
   keywords: [
     "about RaveSoft",
     "software company Ghana",
@@ -96,9 +96,9 @@ export default function AboutPage() {
           </h1>
           <p className="text-gray-400 text-lg leading-relaxed max-w-3xl mx-auto">
             RaveSoft Digital Solutions Ltd is a Ghana-based software and digital transformation
-            company serving businesses, startups, NGOs, and enterprises across all African countries
-            — building websites, software, automation systems, and digital platforms that improve
-            operations and drive growth.
+            company working with businesses, startups, NGOs, and enterprises in Ghana and other
+            African markets. We build websites, software, automation systems, and digital platforms
+            that improve operations and support business growth.
           </p>
         </div>
       </section>
@@ -119,10 +119,9 @@ export default function AboutPage() {
                   websites, disconnected tools, and inefficient operations.
                 </p>
                 <p>
-                  We saw businesses across every African country losing time and money to manual
-                  spreadsheets, paper records, and fragmented systems. We knew technology could
-                  change that — but only if it was built to match how African businesses actually
-                  work.
+                  We saw businesses losing time and money to manual spreadsheets, paper records,
+                  and fragmented systems. We knew technology could change that — but only if it
+                  was built to match how businesses actually work.
                 </p>
                 <p>
                   We believe every serious business deserves technology that is reliable, easy to
