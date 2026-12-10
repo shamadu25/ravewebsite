@@ -39,21 +39,15 @@ export default function SoftwareAppSchema({
       name: "RaveSoft Digital Solutions",
       url: "https://ravesoftsolutions.com",
     },
-    aggregateRating: {
-      "@type": "AggregateRating",
-      ratingValue: "5",
-      ratingCount: "500",
-      bestRating: "5",
-      worstRating: "1",
-    },
+
   };
 
   if (offers) {
     schema.offers = {
       "@type": "Offer",
-      price: offers.price ?? "0",
-      priceCurrency: offers.priceCurrency ?? "USD",
-      description: offers.priceDescription ?? "Contact for pricing",
+      ...(offers.price !== undefined ? { price: offers.price } : {}),
+      ...(offers.priceCurrency ? { priceCurrency: offers.priceCurrency } : {}),
+      ...(offers.priceDescription ? { description: offers.priceDescription } : {}),
     };
   }
 
