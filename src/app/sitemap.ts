@@ -29,7 +29,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority: 0.6,
   }));
 
-  return [
+  const routes: MetadataRoute.Sitemap = [
     { url: base, lastModified: new Date(), changeFrequency: "weekly", priority: 1 },
     { url: `${base}/about`, lastModified: new Date(), changeFrequency: "monthly", priority: 0.8 },
     { url: `${base}/services`, lastModified: new Date(), changeFrequency: "monthly", priority: 0.9 },
@@ -59,4 +59,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...caseStudyRoutes,
     ...industryRoutes,
   ];
+
+  // Prefer the database-published version when a static seed and live article share a slug.
+  const uniqueRoutes = new Map<string, MetadataRoute.Sitemap[number]>();
+  for (const route of routes) uniqueRoutes.set(route.url, route);
+  return Array.from(uniqueRoutes.values());
 }
