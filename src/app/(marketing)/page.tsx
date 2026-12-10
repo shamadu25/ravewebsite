@@ -38,7 +38,6 @@ import IndustryCard from "@/components/ui/IndustryCard";
 import ProcessStep from "@/components/ui/ProcessStep";
 import CTASection from "@/components/ui/CTASection";
 import ProofBar from "@/components/ui/ProofBar";
-import TestimonialsSection from "@/components/ui/TestimonialsSection";
 import FAQAccordion from "@/components/ui/FAQAccordion";
 import CommercialVideo from "@/components/ui/CommercialVideo";
 import {
@@ -50,14 +49,13 @@ import {
   TECH_STACK,
   WHY_RAVESOFT,
   PROOF_ITEMS,
-  TESTIMONIALS,
   FAQ_ITEMS,
 } from "@/lib/data";
 
 export const metadata: Metadata = {
   title: "Software Company in Ghana | Custom Software, POS, ERP & Web Development — RaveSoft",
   description:
-    "RaveSoft is Ghana's #1 software company. We build custom software, POS systems, ERP, mobile apps, SaaS products, and premium websites for businesses across Ghana, Nigeria, Kenya, South Africa, and all 54 African countries.",
+    "RaveSoft Digital Solutions is a Ghana-based software company providing custom software, SaaS platforms, POS and ERP systems, mobile apps, websites and AI automation. We work with businesses in Ghana and other African markets, confirming delivery requirements for each project.",
   keywords: [
     "software company in Ghana",
     "software development company Ghana",
@@ -149,7 +147,7 @@ export default function HomePage() {
             {/* Badge */}
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-2xl bg-amber-500/15 border border-amber-500/30 mb-7 animate-fade-in-up animation-delay-200">
               <div className="w-1.5 h-1.5 rounded-full bg-amber-400 animate-pulse shrink-0" />
-              <span className="text-xs sm:text-sm text-amber-300 font-medium">Ghana&apos;s #1 Software Company · Serving All 54 African Countries</span>
+              <span className="text-xs sm:text-sm text-amber-300 font-medium">Ghana-based software, SaaS and AI automation partner for African businesses</span>
             </div>
 
             {/* Headline */}
@@ -200,9 +198,9 @@ export default function HomePage() {
             {/* Trust indicators */}
             <div className="flex flex-wrap items-center gap-x-6 gap-y-2 animate-fade-in-up animation-delay-600">
               {[
-                "500+ businesses served across Africa",
-                "20+ industries covered",
-                "Ghana HQ · serving all Africa"
+                "Ghana-based software development team",
+                "Business software, SaaS and AI automation",
+                "Remote project delivery across African markets"
               ].map((item) => (
                 <div key={item} className="flex items-center gap-2">
                   <div className="w-1.5 h-1.5 rounded-full bg-green-400" />
@@ -248,7 +246,7 @@ export default function HomePage() {
               {/* overlay badge */}
               <div className="absolute bottom-4 left-4 flex items-center gap-2 bg-black/70 backdrop-blur-sm border border-white/10 rounded-xl px-4 py-2.5">
                 <div className="w-2 h-2 rounded-full bg-green-400 animate-pulse" />
-                <span className="text-white text-sm font-medium">Ghana HQ · Serving all of Africa</span>
+                <span className="text-white text-sm font-medium">Ghana HQ · Working across African markets</span>
               </div>
             </div>
             {/* Right — text */}
@@ -270,9 +268,9 @@ export default function HomePage() {
               </p>
               <div className="space-y-3 mb-8">
                 {[
-                  "Deep domain experience across 20+ industries",
-                  "Your tech partner for strategy, design, build, and support",
-                  "Serving all 54 African countries from our Ghana HQ",
+                  "Business-focused software design and development",
+                  "Strategy, design, implementation, and support",
+                  "Remote collaboration with African businesses",
                   "Ongoing support and product evolution after launch",
                 ].map((item) => (
                   <div key={item} className="flex items-center gap-3">
@@ -625,56 +623,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* TESTIMONIALS */}
-      <section className="bg-white section-padding">
-        <div className="max-w-[1280px] mx-auto px-5 sm:px-8 lg:px-10">
-          <SectionHeader
-            eyebrow="Client Reviews"
-            title="What our clients say about working with RaveSoft"
-            description="These are real businesses running on systems we built. From retail POS to hospital software — here's what they experienced."
-            className="mb-4"
-          />
-          {/* Verified stamp */}
-          <p className="text-center text-sm text-gray-500 mb-8">
-            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-green-50 border border-green-200 text-green-700 font-medium text-xs">
-              <svg className="w-3 h-3 fill-green-500" viewBox="0 0 20 20"><path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clipRule="evenodd" /></svg>
-              Verified clients across Ghana, Nigeria &amp; Kenya
-            </span>
-          </p>
-          {/* Client-type strip */}
-          <div className="flex flex-wrap justify-center gap-2 mb-12">
-            {[
-              { label: "Retail &amp; Supermarkets", icon: "🛒" },
-              { label: "Hospitals &amp; Clinics", icon: "🏥" },
-              { label: "Schools &amp; Colleges", icon: "🎓" },
-              { label: "Hotels &amp; Hospitality", icon: "🏨" },
-              { label: "Manufacturing &amp; ERP", icon: "🏭" },
-              { label: "Construction &amp; HR", icon: "🏗️" },
-            ].map((type) => (
-              <span
-                key={type.label}
-                className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-gray-50 border border-gray-200 text-xs font-medium text-gray-600"
-              >
-                <span role="img" aria-hidden="true">{type.icon}</span>
-                <span dangerouslySetInnerHTML={{ __html: type.label }} />
-              </span>
-            ))}
-          </div>
-          <TestimonialsSection testimonials={TESTIMONIALS} />
-
-          {/* Star aggregate */}
-          <div className="mt-12 flex flex-col sm:flex-row items-center justify-center gap-4">
-            <div className="flex gap-1">
-              {Array.from({ length: 5 }).map((_, i) => (
-                <svg key={i} className="w-6 h-6 fill-amber-400 text-amber-400" viewBox="0 0 20 20">
-                  <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
-                </svg>
-              ))}
-            </div>
-            <p className="text-sm text-gray-500 font-medium">5.0 average · 500+ businesses served across Africa</p>
-          </div>
-        </div>
-      </section>
+      {/* Customer proof is published only when verified, attributable evidence is available. */}
 
       {/* FAQ */}
       <section className="bg-[#F8FAFB] section-padding">

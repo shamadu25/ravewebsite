@@ -44,6 +44,8 @@ const nextConfig: NextConfig = {
       { source: "/portfolio", destination: "/case-studies", permanent: true },
       { source: "/our-services", destination: "/services", permanent: true },
       { source: "/blog-post/:slug", destination: "/blog/:slug", permanent: true },
+      { source: "/blog/why-ravesoft-best-software-company-africa", destination: "/blog/choosing-software-development-partner-africa", permanent: true },
+      { source: "/blog/best-software-companies-ghana-2026", destination: "/blog/evaluate-software-development-company-ghana", permanent: true },
     ];
   },
 };

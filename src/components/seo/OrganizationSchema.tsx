@@ -8,29 +8,17 @@ export default function OrganizationSchema() {
     url: "https://ravesoftsolutions.com",
     logo: "https://ravesoftsolutions.com/img/logo.png",
     description:
-      "RaveSoft Digital Solutions builds websites, custom software, SaaS platforms, POS systems, ERP solutions, mobile apps, and automation for 500+ businesses across Ghana, Nigeria, Kenya, South Africa, and all 40+ African countries.",
+      "RaveSoft Digital Solutions Ltd is a Ghana-based software company building custom software, SaaS platforms, POS and ERP systems, websites, mobile apps and business automation for businesses in Ghana and other African markets.",
     slogan: "Software Solutions Built to Power Modern African Businesses",
     foundingDate: "2020",
     foundingLocation: "Accra, Ghana",
-    numberOfEmployees: { "@type": "QuantitativeValue", minValue: 10 },
-    areaServed: [
-      "Ghana", "Nigeria", "Kenya", "South Africa", "Ivory Coast", "Senegal",
-      "Tanzania", "Uganda", "Ethiopia", "Rwanda", "Cameroon", "Zimbabwe",
-      "Zambia", "Mozambique", "Botswana", "Namibia", "Angola",
-    ],
+    areaServed: ["Ghana", "Nigeria"],
     contactPoint: [
       {
         "@type": "ContactPoint",
         telephone: "+233531561484",
         contactType: "customer service",
         areaServed: "GH",
-        availableLanguage: "English",
-      },
-      {
-        "@type": "ContactPoint",
-        telephone: "+14065186775",
-        contactType: "customer service",
-        areaServed: "US",
         availableLanguage: "English",
       },
     ],
@@ -67,7 +55,7 @@ export default function OrganizationSchema() {
     applicationCategory: "BusinessApplication",
     operatingSystem: "Web, Android, iOS",
     description:
-      "CliqPOS is a cloud POS and business management system trusted by 500+ businesses across Ghana and Nigeria for retail, wholesale, restaurants, supermarkets, and pharmacies.",
+      "CliqPOS is a cloud point-of-sale and business management system for retail, wholesale, restaurant and other business operations. Contact RaveSoft for current availability and product fit.",
     offers: {
       "@type": "Offer",
       availability: "https://schema.org/InStock",
@@ -75,12 +63,7 @@ export default function OrganizationSchema() {
     },
     publisher: { "@id": "https://ravesoftsolutions.com/#organization" },
     url: "https://ravesoftsolutions.com/products/cliqpos",
-    aggregateRating: {
-      "@type": "AggregateRating",
-      ratingValue: "5",
-      bestRating: "5",
-      ratingCount: "500",
-    },
+
   };
 
   return (

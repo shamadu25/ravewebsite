@@ -122,7 +122,7 @@ export default function Footer() {
               {COMPANY.description}
             </p>
             <p className="text-gray-600 text-xs leading-relaxed mb-6 max-w-xs">
-              Active in Ghana · Nigeria · Kenya · South Africa · Ivory Coast · Senegal · Tanzania · Uganda · Rwanda · Ethiopia · Cameroon · and all 54 African countries.
+              Based in Accra, Ghana. We work remotely with businesses in African markets, subject to project scope and local requirements.
             </p>
             {/* Contact Info */}
             <div className="space-y-3">
